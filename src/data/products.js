@@ -13,8 +13,8 @@
 export const CATEGORIES = [
   { slug: 'baby-boy', name: 'Baby boy', text: 'Rompers, dungarees and warm sets for little princes.', image: '/products/king-navy.webp' },
   { slug: 'baby-girl', name: 'Baby girl', text: 'Bows, ruffles and knits, from everyday to party wear.', image: '/products/frock-pink.webp' },
-  { slug: 'essentials', name: 'Essentials', text: 'The small things a newborn needs every day.', image: '/products/booties-pink.webp' },
-  { slug: 'bathing', name: 'Bathing essentials', text: 'Everything for bath time and after.', image: '/products/bathset-blue.webp' },
+  { slug: 'essentials', name: 'Essentials', text: 'The small things a newborn needs every day.', image: '/products/booties-new.webp' },
+  { slug: 'bathing', name: 'Bathing essentials', text: 'Everything for bath time and after.', image: '/products/johnsons-new.webp' },
   { slug: 'mother-care', name: 'Mother care', text: 'Comfort for mothers, at home and out.', image: '/products/bag-sand.webp' },
 ]
 
@@ -166,37 +166,32 @@ const LIST = [
   { id: 'baby-booties', name: 'Knit booties', categories: ['essentials'], basePrice: 450,
     sizes: SMALL,
     colours: [
-      ['Pink', '#eab4bf', 'booties-pink.webp'],
-      ['Blue', '#a9c6da', 'booties-blue.webp'],
-      ['Cream', '#f3e6d2', 'booties-cream.webp'],
-      ['Sage', '#a9bfa4', 'booties-sage.webp'],
+      ['Mustard', '#d09a1f', 'booties-new.webp'],
     ],
-    description: 'One pair of soft booties for little feet, with a ribbed cuff and bow.' },
+    description: 'One pair of knitted booties with a big pom-pom.' },
 
   { id: 'cotton-cap', name: 'Cotton cap', categories: ['essentials'], basePrice: 300,
     sizes: SMALL,
     colours: [
-      ['Pink', '#eab4bf', 'cap-pink.webp'],
-      ['Blue', '#a9c6da', 'cap-blue.webp'],
-      ['Cream', '#f3e6d2', 'cap-cream.webp'],
-      ['Sage', '#a9bfa4', 'cap-sage.webp'],
+      ['Grey', '#999ba0', 'turban-grey.webp'],
+      ['Cream', '#fbeecb', 'turban-cream.webp'],
+      ['Pink', '#f6c6d0', 'turban-pink.webp'],
     ],
-    description: 'A warm cap with a turned cuff and a soft pom-pom.' },
+    photos: ['turban-all.webp'],
+    description: 'A soft stretch turban cap with a knotted bow.' },
 
   { id: 'cotton-bibs', name: 'Cotton bibs, pack of 2', categories: ['essentials'], basePrice: 350,
     colours: [
-      ['Pink', '#eab4bf', 'bibs-pink.webp'],
-      ['Blue', '#a9c6da', 'bibs-blue.webp'],
-      ['Sage', '#a9bfa4', 'bibs-sage.webp'],
+      ['Cream', '#f3e6d2', 'bibs-new.webp'],
+      ['Dusty blue', '#8fa9b8', 'bibs-new.webp'],
+      ['Navy', '#46619c', 'bibs-new.webp'],
     ],
-    description: 'Two cotton bibs for feeds and dribbles, one with a heart and one plain.' },
+    description: 'Soft textured bibs with snap buttons for feeds and dribbles.' },
 
   { id: 'soft-mittens', name: 'Soft mittens', categories: ['essentials'], basePrice: 200,
     sizes: SMALL,
     colours: [
-      ['Pink', '#eab4bf', 'mittens-pink.webp'],
-      ['Blue', '#a9c6da', 'mittens-blue.webp'],
-      ['Cream', '#f3e6d2', 'mittens-cream.webp'],
+      ['Pink', '#e3a0a8', 'mittens-new.webp'],
     ],
     description: 'One pair of soft mittens that help prevent scratches.' },
 
@@ -269,7 +264,7 @@ const LIST = [
   // Bathing essentials
   { id: 'baby-bath-gift-set', name: 'Johnson’s 4-piece baby gift set', categories: ['bathing'], basePrice: 3200,
     colours: [
-      ['Standard', '#a9c8dc', 'bathset-blue.webp'],
+      ['Standard', '#a99bd0', 'johnsons-new.webp'],
     ],
     description: 'A four-piece Johnson’s set for bath time and after.' },
 
@@ -305,7 +300,7 @@ const LIST = [
     description: 'Baby wipes for changes and quick clean-ups.' },
 
   // Mother care. These are starter products: replace them with your real stock
-  { id: 'nursing-pillow', name: 'Nursing pillow', categories: ['mother-care'], basePrice: 200,
+  { id: 'nursing-pillow', name: 'Nursing pillow', categories: ['mother-care'], basePrice: 1800,
     colours: [
       ['Blush', '#f3cfd4', 'npillow-blush.webp'],
       ['Blue', '#c0d5e2', 'npillow-blue.webp'],
