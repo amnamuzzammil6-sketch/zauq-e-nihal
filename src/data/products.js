@@ -3,7 +3,7 @@
 // To add one: put its photos in public/products, copy a block below and edit it.
 //   id          unique, lowercase, used in the web address
 //   categories  any of: baby-boy, baby-girl, essentials, bathing, mother-care
-//   basePrice   your price BEFORE the markup and discount set in src/config.js
+//   basePrice   your Temu cost. Customer pays basePrice + 400 (see src/config.js)
 //   fixedPrice  true sells at exactly basePrice, with no markup and no discount
 //   colours     [name, dot colour, photo]. Delete a line if you do not stock that colour,
 //               or add 'sold out' as a fourth value to show it crossed out.
@@ -23,7 +23,7 @@ const SMALL = ['Newborn', '0 to 6 months', '6 to 12 months']
 
 const LIST = [
   // Baby boy and shared clothing
-  { id: 'king-has-arrived-romper', name: 'The King Has Arrived romper', categories: ['baby-boy'], basePrice: 5000,
+  { id: 'king-has-arrived-romper', name: 'The King Has Arrived romper', categories: ['baby-boy'], basePrice: 2773,
     sizes: CLOTHES,
     colours: [
       ['Navy', '#1b2452', 'king-navy.webp'],
@@ -34,7 +34,7 @@ const LIST = [
     photos: ['king-romper-1.webp'],
     description: 'A long-sleeved romper with a crowned lion print. Snap buttons run from neck to ankle, so changes are quick.' },
 
-  { id: 'little-bear-dungaree', name: 'Little bear dungaree set', categories: ['baby-boy'], basePrice: 5000,
+  { id: 'little-bear-dungaree', name: 'Little bear dungaree set', categories: ['baby-boy'], basePrice: 3296,
     sizes: CLOTHES,
     colours: [
       ['Grey', '#b3a698', 'bear-grey.webp'],
@@ -45,7 +45,7 @@ const LIST = [
     photos: ['bear-dungaree-1.webp'],
     description: 'Ribbed dungarees with a bear face and little ears on the straps, paired with a brown long-sleeved top.' },
 
-  { id: 'dino-fleece-set', name: 'Dino fleece set', categories: ['baby-boy'], basePrice: 5000,
+  { id: 'dino-fleece-set', name: 'Dino fleece set', categories: ['baby-boy'], basePrice: 3890,
     sizes: CLOTHES,
     colours: [
       ['Cream and green', '#6f9a7f', 'dino-1.webp'],
@@ -53,14 +53,14 @@ const LIST = [
     photos: ['dino-set-1.webp'],
     description: 'A fluffy cream and green pullover with a dinosaur that wraps around the sleeve, and matching green trousers.' },
 
-  { id: 'striped-teddy-dungaree', name: 'Striped teddy dungaree set', categories: ['baby-boy'], basePrice: 5000,
+  { id: 'striped-teddy-dungaree', name: 'Striped teddy dungaree set', categories: ['baby-boy'], basePrice: 4022,
     sizes: CLOTHES,
     colours: [
       ['Black', '#1d1d1f', 'striped-1.webp'],
     ],
     description: 'Black ribbed dungarees with a teddy badge over a black and white striped top. Snaps along the inner leg.' },
 
-  { id: 'colour-block-set', name: 'Colour-block ribbed set', categories: ['baby-boy'], basePrice: 5000,
+  { id: 'colour-block-set', name: 'Colour-block ribbed set', categories: ['baby-boy'], basePrice: 4053,
     sizes: CLOTHES,
     colours: [
       ['Brown and cream', '#4a2621', 'block-brown.webp'],
@@ -68,7 +68,7 @@ const LIST = [
     photos: ['colour-block-1.webp'],
     description: 'A brown and cream ribbed sweatshirt with matching brown trousers and soft cuffs.' },
 
-  { id: 'quilted-winter-set', name: 'Quilted winter set', categories: ['baby-boy', 'baby-girl'], basePrice: 5000,
+  { id: 'quilted-winter-set', name: 'Quilted winter set', categories: ['baby-boy', 'baby-girl'], basePrice: 3800,
     sizes: CLOTHES,
     colours: [
       ['Mint', '#b5dac6', 'quilted-mint.webp'],
@@ -78,7 +78,7 @@ const LIST = [
     ],
     description: 'A diamond-quilted jacket with front snaps and matching trousers.' },
 
-  { id: 'teddy-hooded-romper', name: 'Teddy hooded romper', categories: ['baby-boy', 'baby-girl'], basePrice: 5000,
+  { id: 'teddy-hooded-romper', name: 'Teddy hooded romper', categories: ['baby-boy', 'baby-girl'], basePrice: 2993,
     sizes: CLOTHES,
     colours: [
       ['Brown', '#a65f2f', 'teddyromper-brown.webp'],
@@ -88,14 +88,14 @@ const LIST = [
     ],
     description: 'A thick, fluffy romper with a front zip and a bear-face hood, ears included.' },
 
-  { id: 'christmas-hooded-romper', name: 'Merry Christmas hooded set', categories: ['baby-boy', 'baby-girl'], basePrice: 5000,
+  { id: 'christmas-hooded-romper', name: 'Merry Christmas hooded set', categories: ['baby-boy', 'baby-girl'], basePrice: 3200,
     sizes: CLOTHES,
     colours: [
       ['Red', '#c4161c', 'christmas-1.webp'],
     ],
     description: 'Festive red with a Christmas tree print and a fluffy white trim around the hood.' },
 
-  { id: 'pink-satin-frock', name: 'Satin party frock', categories: ['baby-girl'], basePrice: 5000,
+  { id: 'pink-satin-frock', name: 'Satin party frock', categories: ['baby-girl'], basePrice: 3400,
     sizes: CLOTHES,
     colours: [
       ['Pink', '#f0aab4', 'frock-pink.webp'],
@@ -107,7 +107,7 @@ const LIST = [
     photos: ['satin-frock-1.webp'],
     description: 'A full pleated satin skirt, a pearl-beaded collar, and a large bow at the front and back.' },
 
-  { id: 'pink-bow-romper', name: 'Ruffle bow knit romper', categories: ['baby-girl'], basePrice: 5000,
+  { id: 'pink-bow-romper', name: 'Ruffle bow knit romper', categories: ['baby-girl'], basePrice: 2400,
     sizes: CLOTHES,
     colours: [
       ['Pink', '#f0a5b2', 'bowromper-pink.webp'],
@@ -118,7 +118,7 @@ const LIST = [
     photos: ['bow-romper-2.webp'],
     description: 'A knitted romper with a ruffled yoke, a cream bow and button front.' },
 
-  { id: 'lilac-bow-knit-set', name: 'Striped bow knit set', categories: ['baby-girl'], basePrice: 5000,
+  { id: 'lilac-bow-knit-set', name: 'Striped bow knit set', categories: ['baby-girl'], basePrice: 2900,
     sizes: CLOTHES,
     colours: [
       ['Lilac', '#a679d0', 'bowknit-lilac.webp'],
@@ -128,7 +128,7 @@ const LIST = [
     ],
     description: 'A striped jumper with knitted bows and a frilled neck, with matching trousers.' },
 
-  { id: 'pompom-collar-romper', name: 'Pom-pom collar romper', categories: ['baby-girl'], basePrice: 5000,
+  { id: 'pompom-collar-romper', name: 'Pom-pom collar romper', categories: ['baby-girl'], basePrice: 2500,
     sizes: CLOTHES,
     colours: [
       ['Brown collar', '#6e443a', 'pompom-brown.webp'],
@@ -138,7 +138,7 @@ const LIST = [
     ],
     description: 'A cream knitted romper with a cable-knit collar, white pom-poms and buttons along the leg.' },
 
-  { id: 'button-front-set', name: 'Button-front set with cap', categories: ['baby-girl'], basePrice: 5000,
+  { id: 'button-front-set', name: 'Button-front set with cap', categories: ['baby-girl'], basePrice: 2700,
     sizes: CLOTHES,
     colours: [
       ['Rose', '#cf9095', 'button-rose.webp'],
@@ -148,14 +148,14 @@ const LIST = [
     photos: ['button-set-1.webp'],
     description: 'A long-sleeved snap-front top, matching trousers and a cap, with a small embroidered detail.' },
 
-  { id: 'cable-knit-dress', name: 'Cable-knit collar dress', categories: ['baby-girl'], basePrice: 5000,
+  { id: 'cable-knit-dress', name: 'Cable-knit collar dress', categories: ['baby-girl'], basePrice: 2600,
     sizes: CLOTHES,
     colours: [
       ['Blush', '#ecc9c2', 'knitdress-1.webp'],
     ],
     description: 'A blush knitted dress with a round collar, a tie with little pom-poms and a ribbed frill hem.' },
 
-  { id: 'fluffy-jacket', name: 'Fluffy snap jacket', categories: ['baby-girl'], basePrice: 5000,
+  { id: 'fluffy-jacket', name: 'Fluffy snap jacket', categories: ['baby-girl'], basePrice: 2300,
     sizes: CLOTHES,
     colours: [
       ['Soft grey', '#cfcdcf', 'fluffy-1.webp'],
@@ -163,7 +163,7 @@ const LIST = [
     description: 'A soft grey fluffy jacket with front snaps, easy to layer over a bodysuit.' },
 
   // Essentials
-  { id: 'baby-booties', name: 'Knit booties', categories: ['essentials'], basePrice: 800,
+  { id: 'baby-booties', name: 'Knit booties', categories: ['essentials'], basePrice: 450,
     sizes: SMALL,
     colours: [
       ['Pink', '#eab4bf', 'booties-pink.webp'],
@@ -173,7 +173,7 @@ const LIST = [
     ],
     description: 'One pair of soft booties for little feet, with a ribbed cuff and bow.' },
 
-  { id: 'cotton-cap', name: 'Cotton cap', categories: ['essentials'], basePrice: 500,
+  { id: 'cotton-cap', name: 'Cotton cap', categories: ['essentials'], basePrice: 300,
     sizes: SMALL,
     colours: [
       ['Pink', '#eab4bf', 'cap-pink.webp'],
@@ -183,7 +183,7 @@ const LIST = [
     ],
     description: 'A warm cap with a turned cuff and a soft pom-pom.' },
 
-  { id: 'cotton-bibs', name: 'Cotton bibs, pack of 2', categories: ['essentials'], basePrice: 600,
+  { id: 'cotton-bibs', name: 'Cotton bibs, pack of 2', categories: ['essentials'], basePrice: 350,
     colours: [
       ['Pink', '#eab4bf', 'bibs-pink.webp'],
       ['Blue', '#a9c6da', 'bibs-blue.webp'],
@@ -191,7 +191,7 @@ const LIST = [
     ],
     description: 'Two cotton bibs for feeds and dribbles, one with a heart and one plain.' },
 
-  { id: 'soft-mittens', name: 'Soft mittens', categories: ['essentials'], basePrice: 500,
+  { id: 'soft-mittens', name: 'Soft mittens', categories: ['essentials'], basePrice: 200,
     sizes: SMALL,
     colours: [
       ['Pink', '#eab4bf', 'mittens-pink.webp'],
@@ -200,7 +200,7 @@ const LIST = [
     ],
     description: 'One pair of soft mittens that help prevent scratches.' },
 
-  { id: 'baby-socks', name: 'Baby socks', categories: ['essentials'], basePrice: 500,
+  { id: 'baby-socks', name: 'Baby socks', categories: ['essentials'], basePrice: 200,
     sizes: SMALL,
     colours: [
       ['Pink', '#eab4bf', 'socks-pink.webp'],
@@ -210,7 +210,7 @@ const LIST = [
     ],
     description: 'One pair of soft socks with a ribbed cuff.' },
 
-  { id: 'soft-headbands', name: 'Soft headbands, pack of 2', categories: ['essentials'], basePrice: 700,
+  { id: 'soft-headbands', name: 'Soft headbands, pack of 2', categories: ['essentials'], basePrice: 350,
     colours: [
       ['Pink and cream', '#eab4bf', 'headbands-pink-cream.webp'],
       ['Lilac and white', '#c9b6dc', 'headbands-lilac-white.webp'],
@@ -218,7 +218,7 @@ const LIST = [
     ],
     description: 'Two soft stretch headbands with bows.' },
 
-  { id: 'baby-blankets', name: 'Knit baby blanket', categories: ['essentials'], basePrice: 2500,
+  { id: 'baby-blankets', name: 'Knit baby blanket', categories: ['essentials'], basePrice: 1800,
     colours: [
       ['Pinks', '#eab4bf', 'blanket-pink.webp'],
       ['Blues', '#a9c6da', 'blanket-blue.webp'],
@@ -226,7 +226,7 @@ const LIST = [
     ],
     description: 'A soft knitted blanket for the cot, pram or cuddles. Tell us in chat which shade in the photo you prefer.' },
 
-  { id: 'feeding-bottles', name: 'Feeding bottles, pack of 2', categories: ['essentials'], basePrice: 1500,
+  { id: 'feeding-bottles', name: 'Feeding bottles, pack of 2', categories: ['essentials'], basePrice: 900,
     colours: [
       ['Pink', '#eab4bf', 'fbottle-pink.webp'],
       ['Blue', '#a9c6da', 'fbottle-blue.webp'],
@@ -234,7 +234,7 @@ const LIST = [
     ],
     description: 'One large and one small bottle with measuring marks.' },
 
-  { id: 'bunny-rattle', name: 'Bunny ring rattle', categories: ['essentials'], basePrice: 800,
+  { id: 'bunny-rattle', name: 'Bunny ring rattle', categories: ['essentials'], basePrice: 400,
     colours: [
       ['Pink', '#eab4bf', 'rattle-pink.webp'],
       ['Blue', '#a9c6da', 'rattle-blue.webp'],
@@ -242,7 +242,7 @@ const LIST = [
     ],
     description: 'An easy-to-hold ring with beads and a knitted bunny.' },
 
-  { id: 'small-teddy', name: 'Small teddy bear', categories: ['essentials'], basePrice: 1000,
+  { id: 'small-teddy', name: 'Small teddy bear', categories: ['essentials'], basePrice: 700,
     colours: [
       ['Honey', '#d3a878', 'teddy-honey.webp'],
       ['Cream', '#f3e6d2', 'teddy-cream.webp'],
@@ -251,7 +251,7 @@ const LIST = [
     ],
     description: 'A small, huggable teddy bear with a satin bow.' },
 
-  { id: 'photo-frame', name: 'Baby photo frame', categories: ['essentials'], basePrice: 1200,
+  { id: 'photo-frame', name: 'Baby photo frame', categories: ['essentials'], basePrice: 800,
     colours: [
       ['Oak', '#d9b48a', 'frame-oak.webp'],
       ['White', '#fbfaf6', 'frame-white.webp'],
@@ -267,13 +267,13 @@ const LIST = [
     description: 'One pack of Pampers in the size you choose.' },
 
   // Bathing essentials
-  { id: 'baby-bath-gift-set', name: 'Johnson’s 4-piece baby gift set', categories: ['bathing'], basePrice: 4000,
+  { id: 'baby-bath-gift-set', name: 'Johnson’s 4-piece baby gift set', categories: ['bathing'], basePrice: 3200,
     colours: [
       ['Standard', '#a9c8dc', 'bathset-blue.webp'],
     ],
     description: 'A four-piece Johnson’s set for bath time and after.' },
 
-  { id: 'hooded-towel', name: 'Hooded baby towel', categories: ['bathing'], basePrice: 2000,
+  { id: 'hooded-towel', name: 'Hooded baby towel', categories: ['bathing'], basePrice: 1400,
     colours: [
       ['Pink', '#eab4bf', 'towel-pink.webp'],
       ['Blue', '#a9c6da', 'towel-blue.webp'],
@@ -282,7 +282,7 @@ const LIST = [
     ],
     description: 'A fluffy towel with a teddy hood, to wrap baby up straight from the bath.' },
 
-  { id: 'grooming-kit', name: 'Baby grooming kit', categories: ['bathing'], basePrice: 2000,
+  { id: 'grooming-kit', name: 'Baby grooming kit', categories: ['bathing'], basePrice: 1100,
     colours: [
       ['Pink', '#eab4bf', 'grooming-pink.webp'],
       ['Blue', '#a9c6da', 'grooming-blue.webp'],
@@ -290,7 +290,7 @@ const LIST = [
     ],
     description: 'The basics for brushing hair, trimming tiny nails and clearing little noses.' },
 
-  { id: 'bath-ducks', name: 'Bath ducks, set of 3', categories: ['bathing'], basePrice: 800,
+  { id: 'bath-ducks', name: 'Bath ducks, set of 3', categories: ['bathing'], basePrice: 400,
     colours: [
       ['Yellow', '#f6c93f', 'ducks-yellow.webp'],
       ['Pink', '#f0a3b4', 'ducks-pink.webp'],
@@ -298,14 +298,14 @@ const LIST = [
     ],
     description: 'One big duck and two little ones to float at bath time.' },
 
-  { id: 'baby-wipes', name: 'Baby wipes', categories: ['bathing'], basePrice: 1000,
+  { id: 'baby-wipes', name: 'Baby wipes', categories: ['bathing'], basePrice: 400,
     colours: [
       ['Standard', '#8fbcd8', 'wipes-blue.webp'],
     ],
     description: 'Baby wipes for changes and quick clean-ups.' },
 
   // Mother care. These are starter products: replace them with your real stock
-  { id: 'nursing-pillow', name: 'Nursing pillow', categories: ['mother-care'], basePrice: 5000,
+  { id: 'nursing-pillow', name: 'Nursing pillow', categories: ['mother-care'], basePrice: 1800,
     colours: [
       ['Blush', '#f3cfd4', 'npillow-blush.webp'],
       ['Blue', '#c0d5e2', 'npillow-blue.webp'],
@@ -314,7 +314,7 @@ const LIST = [
     ],
     description: 'A curved pillow that supports baby at feeding height.' },
 
-  { id: 'diaper-bag', name: 'Diaper bag', categories: ['mother-care'], basePrice: 5000,
+  { id: 'diaper-bag', name: 'Diaper bag', categories: ['mother-care'], basePrice: 2200,
     colours: [
       ['Sand', '#dccbb2', 'bag-sand.webp'],
       ['Navy', '#34465c', 'bag-navy.webp'],
@@ -323,7 +323,7 @@ const LIST = [
     ],
     description: 'A roomy bag for diapers, bottles and a change of clothes, with side and front pockets.' },
 
-  { id: 'nursing-cover', name: 'Nursing cover', categories: ['mother-care'], basePrice: 5000,
+  { id: 'nursing-cover', name: 'Nursing cover', categories: ['mother-care'], basePrice: 900,
     colours: [
       ['Blush', '#f3cfd4', 'ncover-blush.webp'],
       ['Sage', '#c0cfba', 'ncover-sage.webp'],
@@ -331,7 +331,7 @@ const LIST = [
     ],
     description: 'A light, breathable cover for feeding in private when you are out.' },
 
-  { id: 'mothers-tumbler', name: 'Mother’s tumbler', categories: ['mother-care'], basePrice: 2500,
+  { id: 'mothers-tumbler', name: 'Mother’s tumbler', categories: ['mother-care'], basePrice: 1200,
     colours: [
       ['Blush', '#ecb9bf', 'tumbler-blush.webp'],
       ['Sage', '#a9bfa4', 'tumbler-sage.webp'],
