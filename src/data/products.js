@@ -305,7 +305,7 @@ const LIST = [
     description: 'Baby wipes for changes and quick clean-ups.' },
 
   // Mother care. These are starter products: replace them with your real stock
-  { id: 'nursing-pillow', name: 'Nursing pillow', categories: ['mother-care'], basePrice: 1800,
+  { id: 'nursing-pillow', name: 'Nursing pillow', categories: ['mother-care'], basePrice: 200,
     colours: [
       ['Blush', '#f3cfd4', 'npillow-blush.webp'],
       ['Blue', '#c0d5e2', 'npillow-blue.webp'],
